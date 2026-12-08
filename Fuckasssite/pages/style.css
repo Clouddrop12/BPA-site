@@ -48,6 +48,9 @@ html, body {
 }
         * {box-sizing: border-box}
 
+/*everything below this is from w3 schools and everything above this is LWK 
+AI. :(
+
 /* Full-width input fields */
   input[type=text], input[type=password] {
   width: 100%;
