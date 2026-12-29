@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscription plans | Marlowby</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hotbar-container"></div>
+    <div class="wrap section">
+    <h1>Subscription plans</h1>
+    <p>Start with a free trial month on any plan, and cancel before it ends to pay nothing.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Essential</h3>
+        <div class="price">$24<small> per month</small></div>
+        <p>2 boxes a month.</p>
+        <ul>
+          <li>One curated community per month</li>
+          <li>Maker story cards</li>
+          <li>Free trial month</li>
+        </ul>
+        <a class="btn" href="signUp.html">Start Essential</a>
+      </div>
+
+      <div class="plan pop">
+        <h3>Plus</h3>
+        <div class="price">$44<small> per month</small></div>
+        <p>4 boxes a month.</p>
+        <ul>
+          <li>Everything in Essential</li>
+          <li>Member discounts on maker shops</li>
+          <li>Early access to new cities</li>
+        </ul>
+        <a class="btn" href="signUp.html">Start Plus</a>
+      </div>
+
+      <div class="plan">
+        <h3>Premium</h3>
+        <div class="price">$62<small> per month</small></div>
+        <p>6 boxes a month.</p>
+        <ul>
+          <li>Everything in Plus</li>
+          <li>Free gift box once a year</li>
+          <li>Invitations to maker events</li>
+        </ul>
+        <a class="btn" href="signUp.html">Start Premium</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    fetch('hotbar.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('hotbar-container').innerHTML = data;
+      });
+  </script>
+</body>
+</html>
