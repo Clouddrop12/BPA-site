@@ -3,24 +3,183 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Page Title</title>
+  <title>Monthly Boxes</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div id="hotbar-container"></div>
-<!--code this page-->
-<div class = "bruhtton">
-  <button type: "essential">Essential </button>
-  <button type: "plus">Plus+</button>
-  <button type: "premium">Premium </button>
+
+  <div class="monthly-title">
+    <p>MADE AROUND YOU!</p>
+    <h1>The Marlowby Edit</h1>
+    <p>Discover local businesses, explore new cities, and bring a little piece of somewhere special home.</p>
   </div>
-<div class="checkbox-grid">
-  <label><input type="checkbox" name="opt" value="1"> City 1</label>
-  <label><input type="checkbox" name="opt" value="2"> City 2</label>
-  <label><input type="checkbox" name="opt" value="3"> City 3</label>
-  <label><input type="checkbox" name="opt" value="4"> City 4</label>
-  <label><input type="checkbox" name="opt" value="5"> City 5</label>
-  <label><input type="checkbox" name="opt" value="6"> City 6</label>
+
+  <div class="monthly-feature">
+    <div>
+      <p>THIS MONTH'S FEATURE</p>
+      <h2>Texas</h2>
+      <p>Discover local makers, independent businesses, and unique finds.</p>
+      <p><strong>State nickname:</strong> The Lone Star State</p>
+    </div>
+    <div class="texas-design">
+      <h2>★</h2>
+      <h3>THE LONE STAR STATE</h3>
+      <p>MARLOWBY</p>
+    </div>
+  </div>
+
+  <div class="monthly-plans">
+    <h2>Choose Your Plan</h2>
+    <p>Select the membership that works best for you.</p>
+
+    <div class="plan-grid">
+
+      <div class="plan-card">
+        <h3>Essential</h3>
+        <p class="plan-price">A little discovery every month</p>
+        <p>Explore two cities through a curated selection of local products, small businesses, and regional favorites.</p>
+        <p><strong>Includes:</strong></p>
+        <p>Up to 2 city selections</p>
+        <button type="button" data-plan="essential">Choose Essential</button>
+      </div>
+
+      <div class="plan-card">
+        <h3>Plus</h3>
+        <p class="plan-price">More places to discover</p>
+        <p>Expand your experience with products and discoveries from four different cities.</p>
+        <p><strong>Includes:</strong></p>
+        <p>Up to 4 city selections</p>
+        <button type="button" data-plan="plus">Choose Plus+</button>
+      </div>
+
+      <div class="plan-card">
+        <h3>Premium</h3>
+        <p class="plan-price">The full exploration</p>
+        <p>Experience a wider variety of local makers, regional specialties, and businesses across six cities.</p>
+        <p><strong>Includes:</strong></p>
+        <p>Up to 6 city selections</p>
+        <button type="button" data-plan="premium">Choose Premium</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="city-section">
+    <h2>Choose Your Cities</h2>
+    <p>Select the places you would like featured in your monthly boxes.</p>
+
+    <div class="city-count">
+      <strong>0 of 2 cities selected</strong>
+      <div class="city-meter"></div>
+    </div>
+
+    <div class="checkbox-grid">
+      <label>
+        <input type="checkbox" name="opt" value="Austin">
+        Austin
+        <small>Music, makers, and independent shops</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="Houston">
+        Houston
+        <small>Global flavors and creative markets</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="Dallas">
+        Dallas
+        <small>Design, boutiques, and new ideas</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="San Antonio">
+        San Antonio
+        <small>Artisan traditions and local food</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="Galveston">
+        Galveston
+        <small>Coastal finds and Gulf specialties</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="Fort Worth">
+        Fort Worth
+        <small>Western heritage and handmade goods</small>
+      </label>
+    </div>
+  </div>
+
+  <div class="box-design">
+    <h2>Customize Your Box</h2>
+    <p>Add your own finishing touches to your monthly delivery.</p>
+
+    <div class="box-preview">
+      <div class="box-lid">
+        <span>★</span>
+      </div>
+      <div class="box-front">
+        <h3>MARLOWBY</h3>
+        <p>THE LOCAL EDIT</p>
+        <p>TEXAS</p>
+      </div>
+    </div>
+
+    <p>Choose Your Box Edition</p>
+
+    <div class="edition-grid">
+      <label class="edition-card">
+        <input type="radio" name="box-edition" value="local-edit">
+        <h3>The Local Edit</h3>
+        <p>A collection of locally made products, independent businesses, and unique finds from your selected cities.</p>
+      </label>
+
+      <label class="edition-card">
+        <input type="radio" name="box-edition" value="taste-of-somewhere">
+        <h3>Taste of Somewhere</h3>
+        <p>Explore regional flavors through locally sourced snacks, specialty foods, and culinary discoveries.</p>
+      </label>
+
+      <label class="edition-card">
+        <input type="radio" name="box-edition" value="makers-edit">
+        <h3>Maker's Edit</h3>
+        <p>Discover handmade goods, creative products, and the stories behind the small businesses that make them.</p>
+      </label>
+    </div>
+
+    <p>Choose a box color</p>
+
+    <div class="color-options">
+      <label>
+        <input type="radio" name="box-color" value="cherry">
+        Cherry
+      </label>
+
+      <label>
+        <input type="radio" name="box-color" value="espresso">
+        Espresso
+      </label>
+
+      <label>
+        <input type="radio" name="box-color" value="umber">
+        Umber
+      </label>
+
+      <label>
+        <input type="radio" name="box-color" value="parchment">
+        Parchment
+      </label>
+    </div>
+
+    <label for="box-state">State printed on your box</label>
+    <input type="text" id="box-state" value="Texas">
+
+    <button type="button">Save Box Design</button>
+  </div>
+
   <script>
     fetch('hotbar.html')
       .then(response => response.text())
