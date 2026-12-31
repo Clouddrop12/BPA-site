@@ -8,11 +8,29 @@
 </head>
 <body>
   <div id="hotbar-container"></div>
-  account page
 <!--code this page code and a way to get to the login page
 from here ¯\_(ツ)_/¯-->
-  
-
+<p>You're not logged in! To save details, please log in <a href="login.html">here</a>.</p>
+  <div class = "accountPg">
+    <img src="image/guy.png" alt="Description of the image" width="150" height="150">
+  <p>first name</p>
+  <form>
+  <input type="text" placeholder="First name">
+  <p>last name</p>
+  <form>
+  <input type="text" placeholder="Last name">
+   <p>E-mail</p>
+  <form>
+  <input type="text" placeholder="example@example.ex"> 
+   <p>Phone-number</p>
+  <form>
+  <input type="text" placeholder="+X(XXX)-XXX-XXXXx"> 
+   <p>Address</p>
+  <form>
+  <input type="text" placeholder="Address"> 
+  <button type="submit" class="btn">Save</button>
+</form>
+    </div>
   <script>
     fetch('hotbar.html')
       .then(response => response.text())
