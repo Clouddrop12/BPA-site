@@ -1,17 +1,189 @@
-<!--if ur name is jason beltran figure out how github
-pages(tm) work and make sure we dont lose any features.-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Page Title</title>
+  <title>Marlowby Discover, connect, support local</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div id="hotbar-container"></div>
-home
-  <!--code this page-->
+
+  <main>
+    <!-- Hero: what Marlowby is, two calls to action, coded Marlowby box -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-grid">
+
+        <div class="hero-text">
+          <p class="tag">Discover. Connect. Support local.</p>
+          <h1 id="hero-title">Every town keeps something worth finding.</h1>
+          <p class="lead">Marlowby is a monthly subscription box that brings you food, goods and handmade things from independent businesses in one community at a time, with the story of who made them tucked inside.</p>
+
+          <div class="cta">
+            <a class="btn" href="Monthly_Boxes.html">Explore the boxes</a>
+            <a class="btn ghost" href="#how">See how it works</a>
+          </div>
+        </div>
+
+        <!-- The box is drawn in code (SVG). Colors are set in style.css section 9. -->
+        <figure class="hero-box">
+          <svg viewBox="0 0 400 340" role="img" aria-label="Illustration of a Marlowby box with a candle, a jar and a notebook inside">
+            <ellipse class="bx-shadow" cx="200" cy="292" rx="150" ry="14"/>
+
+            <defs>
+              <clipPath id="bx-opening"><polygon points="60,140 200,90 340,140 200,190"/></clipPath>
+            </defs>
+
+            <!-- inside of the box: two back walls, then crinkle paper -->
+            <polygon class="bx-wall-l" points="60,140 200,90 200,190"/>
+            <polygon class="bx-wall-r" points="200,90 340,140 200,190"/>
+            <polygon class="bx-tissue-back" clip-path="url(#bx-opening)" points="62,150 78,141 94,152 110,143 126,154 142,145 158,155 174,146 190,156 206,147 222,156 238,148 254,157 270,148 286,156 302,147 318,155 338,146 338,205 62,205"/>
+
+            <!-- candle -->
+            <rect class="bx-candle" x="124" y="110" width="32" height="68" rx="3"/>
+            <ellipse class="bx-candle-top" cx="140" cy="110" rx="16" ry="5"/>
+            <rect class="bx-candle-label" x="124" y="130" width="32" height="22"/>
+            <line class="bx-wick" x1="140" y1="110" x2="140" y2="105"/>
+
+            <!-- jar -->
+            <rect class="bx-jar" x="186" y="122" width="40" height="70" rx="7"/>
+            <rect class="bx-jar-cap" x="184" y="110" width="44" height="14" rx="3"/>
+            <rect class="bx-jar-label" x="192" y="140" width="28" height="22" rx="2"/>
+
+            <!-- notebook -->
+            <polygon class="bx-book" points="252,123 292,109 292,166 252,180"/>
+            <polygon class="bx-book-spine" points="252,123 259,120.5 259,182.5 252,180"/>
+            <polygon class="bx-book-band" points="279,111.5 284,109.7 284,164 279,165.8"/>
+
+            <!-- crinkle paper in front of the items -->
+            <polygon class="bx-tissue" clip-path="url(#bx-opening)" points="60,131.0 70,140.6 80,136.1 90,146.7 100,146.3 110,155.9 120,151.4 130,162.0 140,159.6 150,169.1 160,164.7 170,175.3 180,174.9 190,184.4 200,180.0 210,183.4 220,173.9 230,176.3 240,164.7 250,168.1 260,160.6 270,163.0 280,151.4 290,154.9 300,145.3 310,147.7 320,136.1 330,139.6 340,132.0 340,205 60,205"/>
+
+            <!-- front faces of the box -->
+            <polygon class="bx-left" points="60,140 200,190 200,300 60,250"/>
+            <polygon class="bx-right" points="200,190 340,140 340,250 200,300"/>
+            <polygon class="bx-ribbon-side" points="263,167.5 287,159 287,269 263,277.5"/>
+
+            <!-- label on the front -->
+            <g transform="translate(80,176) skewY(19.65)">
+              <rect class="bx-label" x="0" y="0" width="100" height="54" rx="2"/>
+              <text class="bx-title" x="50" y="25" text-anchor="middle">Marlowby</text>
+              <text class="bx-sub" x="50" y="42" text-anchor="middle">Monthly local box</text>
+            </g>
+
+            <!-- lid (lifts on hover) -->
+            <g class="lid">
+              <polygon class="bx-left" points="50,128 200,184 200,206 50,150"/>
+              <polygon class="bx-right" points="200,184 350,128 350,150 200,206"/>
+              <polygon class="bx-top" points="50,128 200,72 350,128 200,184"/>
+              <polygon class="bx-ribbon" points="113,104.5 137,95.5 287,151.5 263,160.5"/>
+              <polygon class="bx-ribbon-side" points="263,160.5 287,151.5 287,173.5 263,182.5"/>
+            </g>
+          </svg>
+          <figcaption>Hover or tap the box to peek inside.</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- 2. WHAT IT IS + HOW IT WORKS -->
+    <section id="how" class="wrap section" aria-labelledby="how-title">
+      <h2 id="how-title">What is Marlowby?</h2>
+      <p>Marlowby connects you with independent businesses and the communities they call home. Each month we feature one state, work with the makers, farms and shops in its cities, and send you a box of what we find. Every item comes with the maker’s name and story, so you know who you are supporting.</p>
+
+      <ol class="steps">
+        <li>
+          <h3>Choose a plan</h3>
+          <p>Get 2, 4 or 6 boxes a month, with a free trial month to start. <a href="Membership.html">See plans</a></p>
+        </li>
+        <li>
+          <h3>Pick your cities</h3>
+          <p>Choose cities from the state of the month and design your own box. <a href="Monthly_Boxes.html">Plan your box</a></p>
+        </li>
+        <li>
+          <h3>Open and discover</h3>
+          <p>Unpack your box, read the maker stories, and find the businesses in person.</p>
+        </li>
+      </ol>
+
+      <div class="cta">
+        <a class="btn" href="signUp.html">Create an account</a>
+        <a class="btn ghost" href="login.html">Log in</a>
+      </div>
+    </section>
+
+    <!-- 3. PREVIEWS: boxes, local businesses, regional spotlight -->
+    <section class="wrap section" aria-labelledby="preview-title">
+      <h2 id="preview-title">A look at what’s inside</h2>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>Monthly boxes</h3>
+          <p>Three editions to choose from, or design your own.</p>
+          <ul>
+            <li><strong>The Local Edit:</strong> a mix from independent makers</li>
+            <li><strong>Taste of Somewhere:</strong> regional flavors</li>
+            <li><strong>Maker’s Edit:</strong> handmade goods</li>
+          </ul>
+          <a class="btn" href="Monthly_Boxes.html">See the boxes</a>
+        </article>
+
+        <article class="card">
+          <h3>Local business discovery</h3>
+          <p>Meet the independent makers, farms and shops behind every box, and find the markets where you can visit them in person.</p>
+          <a class="btn" href="Suppliers.html">Meet the makers</a>
+        </article>
+
+        <article class="card">
+          <p class="tag">State of the month</p>
+          <h3>Texas, the Lone Star State</h3>
+          <p>Pecans, Gulf seafood and salsa. Pick from Austin, Houston, Galveston and more.</p>
+          <a class="btn" href="Monthly_Boxes.html">Explore Texas</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. MISSION AND COMMUNITY IMPACT -->
+    <section class="wrap section" aria-labelledby="mission-title">
+      <h2 id="mission-title">Why Marlowby exists</h2>
+      <p>Every community has people, products and stories worth discovering, and most never reach beyond the next town. Marlowby connects them to people who will appreciate them, and sends the support back to the makers.</p>
+
+      <div class="points">
+        <div>
+          <h3>Local first</h3>
+          <p>We feature independent businesses, not big chains.</p>
+        </div>
+        <div>
+          <h3>Makers get seen</h3>
+          <p>Every box names the people behind each item.</p>
+        </div>
+        <div>
+          <h3>Communities connect</h3>
+          <p>Customers, makers and neighbors share one place to meet.</p>
+        </div>
+      </div>
+
+      <a class="btn ghost" href="Community.html">Join the community</a>
+    </section>
+
+    <!-- 5. WHERE TO GO NEXT -->
+    <section class="wrap section" aria-labelledby="explore-title">
+      <h2 id="explore-title">Where to go next</h2>
+
+      <nav class="link-grid" aria-label="Explore Marlowby">
+        <a class="card link-card" href="Monthly_Boxes.html"><h3>Monthly Boxes</h3><p>See this month’s state and design your box.</p></a>
+        <a class="card link-card" href="Membership.html"><h3>Membership</h3><p>Compare plans and start your free trial.</p></a>
+        <a class="card link-card" href="Suppliers.html"><h3>Suppliers</h3><p>Meet the makers, or apply to be featured.</p></a>
+        <a class="card link-card" href="Community.html"><h3>Community</h3><p>Stories and events from the places we feature.</p></a>
+        <a class="card link-card" href="Help.html"><h3>Help</h3><p>Answers about plans, delivery and accounts.</p></a>
+        <a class="card link-card" href="Account.html"><h3>Account</h3><p>Update and manage profile information.</p></a>
+      </nav>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">Marlowby. Discover, connect, support local.</div>
+  </footer>
 
   <script>
     fetch('hotbar.html')
