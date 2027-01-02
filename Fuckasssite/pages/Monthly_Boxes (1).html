@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Boxes | Marlowby</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hotbar-container"></div>
+
+  <!-- INTRO + THREE-STEP PATH -->
+  <div class="monthly-title wrap section">
+    <h1>Marlowby's Monthly Edit</h1>
+    <p class="lead">Discover local businesses, explore new cities, and bring a little piece of somewhere special home.</p>
+    <ol class="step-strip" aria-label="How to build your box">
+      <li><a href="#step-plan">Choose your plan</a></li>
+      <li><a href="#step-cities">Choose your cities</a></li>
+      <li><a href="#step-design">Design your box</a></li>
+    </ol>
+  </div>
+
+  <!-- THIS MONTH'S FEATURE -->
+  <div class="monthly-feature wrap section">
+    <div>
+      <p class="tag">This month's feature</p>
+      <h2>Texas</h2>
+      <p>Discover local makers, independent businesses, and unique finds.</p>
+      <p><strong>State nickname:</strong> The Lone Star State</p>
+    </div>
+    <div class="texas-design">
+      <h2>★</h2>
+      <h3>The Lone Star State</h3>
+      <p>Marlowby</p>
+    </div>
+  </div>
+
+  <!-- STEP 1: PLAN -->
+  <div class="monthly-plans wrap section" id="step-plan">
+    <p class="tag">Step 1 of 3</p>
+    <h2>Choose Your Plan</h2>
+    <p>Your plan decides how many cities you can pick for your box.</p>
+
+    <div class="plan-grid">
+
+      <div class="plan-card">
+        <h3>Essential</h3>
+        <p class="plan-price">A little discovery every month</p>
+        <p>Explore two cities through a curated selection of local products, small businesses, and regional favorites.</p>
+        <p><strong>Includes:</strong> Up to 2 city selections</p>
+        <button type="button" class="btn" data-plan="essential" aria-pressed="false">Choose Essential</button>
+      </div>
+
+      <div class="plan-card">
+        <h3>Plus</h3>
+        <p class="plan-price">More places to discover</p>
+        <p>Expand your experience with products and discoveries from four different cities.</p>
+        <p><strong>Includes:</strong> Up to 4 city selections</p>
+        <button type="button" class="btn" data-plan="plus" aria-pressed="false">Choose Plus</button>
+      </div>
+
+      <div class="plan-card">
+        <h3>Premium</h3>
+        <p class="plan-price">The full exploration</p>
+        <p>Experience a wider variety of local makers, regional specialties, and businesses across six cities.</p>
+        <p><strong>Includes:</strong> Up to 6 city selections</p>
+        <button type="button" class="btn" data-plan="premium" aria-pressed="false">Choose Premium</button>
+      </div>
+
+    </div>
+
+    <p class="plan-note">New here? Try any plan to preview your choices. You confirm your plan when you sign up. <a href="Membership.html">Compare plans</a> or <a href="signUp.html">create an account</a>.</p>
+  </div>
+
+  <!-- STEP 2: CITIES -->
+  <div class="city-section wrap section" id="step-cities">
+    <p class="tag">Step 2 of 3</p>
+    <h2>Choose Your Cities</h2>
+    <p>Select the places you would like featured in your monthly boxes.</p>
+
+    <div class="city-count" aria-live="polite">
+      <strong id="city-count-text">0 of 2 cities selected</strong>
+      <div class="city-meter"><span id="city-meter-fill"></span></div>
+      <p class="hint" id="city-hint"></p>
+    </div>
+
+    <div class="checkbox-grid">
+      <label>
+        <input type="checkbox" name="opt" value="Austin">
+        Austin
+        <small>Music, makers, and independent shops</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="Houston">
+        Houston
+        <small>Global flavors and creative markets</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="Dallas">
+        Dallas
+        <small>Design, boutiques, and new ideas</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="San Antonio">
+        San Antonio
+        <small>Artisan traditions and local food</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="Galveston">
+        Galveston
+        <small>Coastal finds and Gulf specialties</small>
+      </label>
+
+      <label>
+        <input type="checkbox" name="opt" value="Fort Worth">
+        Fort Worth
+        <small>Western heritage and handmade goods</small>
+      </label>
+    </div>
+  </div>
+
+  <!-- STEP 3: DESIGN YOUR BOX -->
+  <div class="box-design wrap section" id="step-design">
+    <p class="tag">Step 3 of 3</p>
+    <h2>Customize Your Box</h2>
+    <p>Add your own finishing touches to your monthly delivery. The preview updates as you choose.</p>
+
+    <div class="split">
+
+      <!-- Live preview. The box is drawn in code (SVG); colors are set by the script below. -->
+      <figure class="box-preview hero-box">
+        <svg viewBox="0 0 400 340" role="img" aria-label="Preview of your Marlowby box">
+          <ellipse class="bx-shadow" cx="200" cy="292" rx="150" ry="14"/>
+
+          <defs>
+            <clipPath id="bx-opening"><polygon points="60,140 200,90 340,140 200,190"/></clipPath>
+          </defs>
+
+          <!-- inside of the box: two back walls, then crinkle paper -->
+          <polygon class="bx-wall-l" points="60,140 200,90 200,190"/>
+          <polygon class="bx-wall-r" points="200,90 340,140 200,190"/>
+          <polygon class="bx-tissue-back" clip-path="url(#bx-opening)" points="62,150 78,141 94,152 110,143 126,154 142,145 158,155 174,146 190,156 206,147 222,156 238,148 254,157 270,148 286,156 302,147 318,155 338,146 338,205 62,205"/>
+
+          <!-- candle -->
+          <rect class="bx-candle" x="124" y="110" width="32" height="68" rx="3"/>
+          <ellipse class="bx-candle-top" cx="140" cy="110" rx="16" ry="5"/>
+          <rect class="bx-candle-label" x="124" y="130" width="32" height="22"/>
+          <line class="bx-wick" x1="140" y1="110" x2="140" y2="105"/>
+
+          <!-- jar -->
+          <rect class="bx-jar" x="186" y="122" width="40" height="70" rx="7"/>
+          <rect class="bx-jar-cap" x="184" y="110" width="44" height="14" rx="3"/>
+          <rect class="bx-jar-label" x="192" y="140" width="28" height="22" rx="2"/>
+
+          <!-- notebook -->
+          <polygon class="bx-book" points="252,123 292,109 292,166 252,180"/>
+          <polygon class="bx-book-spine" points="252,123 259,120.5 259,182.5 252,180"/>
+          <polygon class="bx-book-band" points="279,111.5 284,109.7 284,164 279,165.8"/>
+
+          <!-- crinkle paper in front of the items -->
+          <polygon class="bx-tissue" clip-path="url(#bx-opening)" points="60,131.0 70,140.6 80,136.1 90,146.7 100,146.3 110,155.9 120,151.4 130,162.0 140,159.6 150,169.1 160,164.7 170,175.3 180,174.9 190,184.4 200,180.0 210,183.4 220,173.9 230,176.3 240,164.7 250,168.1 260,160.6 270,163.0 280,151.4 290,154.9 300,145.3 310,147.7 320,136.1 330,139.6 340,132.0 340,205 60,205"/>
+
+          <!-- front faces of the box -->
+          <polygon class="bx-left" points="60,140 200,190 200,300 60,250"/>
+          <polygon class="bx-right" points="200,190 340,140 340,250 200,300"/>
+          <polygon class="bx-ribbon-side" points="263,167.5 287,159 287,269 263,277.5"/>
+
+          <!-- label on the front -->
+          <g transform="translate(80,176) skewY(19.65)">
+            <rect class="bx-label" x="0" y="0" width="100" height="54" rx="2"/>
+            <text class="bx-title" x="50" y="20" text-anchor="middle">Marlowby</text>
+            <text class="bx-sub" id="bx-edition" x="50" y="33" text-anchor="middle">The Local Edit</text>
+            <text class="bx-sub" id="bx-state" x="50" y="46" text-anchor="middle">Texas</text>
+          </g>
+
+          <!-- lid (lifts on hover) -->
+          <g class="lid">
+            <polygon class="bx-left" points="50,128 200,184 200,206 50,150"/>
+            <polygon class="bx-right" points="200,184 350,128 350,150 200,206"/>
+            <polygon class="bx-top" points="50,128 200,72 350,128 200,184"/>
+            <polygon class="bx-ribbon" points="113,104.5 137,95.5 287,151.5 263,160.5"/>
+            <polygon class="bx-ribbon-side" points="263,160.5 287,151.5 287,173.5 263,182.5"/>
+          </g>
+        </svg>
+        <figcaption>Hover or tap the box to lift the lid.</figcaption>
+      </figure>
+
+      <div class="box-controls">
+        <fieldset>
+          <legend>Choose your box edition</legend>
+          <div class="edition-grid">
+            <label class="edition-card">
+              <input type="radio" name="box-edition" value="local-edit" checked>
+              <h3>The Local Edit</h3>
+              <p>A collection of locally made products, independent businesses, and unique finds from your selected cities.</p>
+            </label>
+
+            <label class="edition-card">
+              <input type="radio" name="box-edition" value="taste-of-somewhere">
+              <h3>Taste of Somewhere</h3>
+              <p>Explore regional flavors through locally sourced snacks, specialty foods, and culinary discoveries.</p>
+            </label>
+
+            <label class="edition-card">
+              <input type="radio" name="box-edition" value="makers-edit">
+              <h3>Maker's Edit</h3>
+              <p>Discover handmade goods, creative products, and the stories behind the small businesses that make them.</p>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Choose a box color</legend>
+          <div class="color-options">
+            <label><input type="radio" name="box-color" value="cherry" checked><span><i class="dot cherry"></i>Cherry</span></label>
+            <label><input type="radio" name="box-color" value="espresso"><span><i class="dot espresso"></i>Espresso</span></label>
+            <label><input type="radio" name="box-color" value="umber"><span><i class="dot umber"></i>Umber</span></label>
+            <label><input type="radio" name="box-color" value="parchment"><span><i class="dot parchment"></i>Parchment</span></label>
+          </div>
+        </fieldset>
+
+        <label for="box-state">State printed on your box</label>
+        <input type="text" id="box-state" value="Texas" maxlength="20">
+      </div>
+
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="card" id="summary">
+      <h3>Your box so far</h3>
+      <dl class="summary">
+        <dt>Plan: </dt><dd id="sum-plan"></dd>
+        <dt>Cities: </dt><dd id="sum-cities"></dd>
+        <dt>Edition: </dt><dd id="sum-edition"></dd>
+        <dt>Color: </dt><dd id="sum-color"></dd>
+        <dt>Printed state: </dt><dd id="sum-state"></dd>
+      </dl>
+      <button type="button" class="btn" id="save-design">Save Box Design</button>
+      <p class="save-msg" id="save-msg" role="status" hidden>Design saved on this device. Next: <a href="Membership.html">confirm your plan</a> or <a href="signUp.html">create an account</a> to order.</p>
+    </div>
+  </div>
+  <script>
+    fetch('hotbar.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('hotbar-container').innerHTML = data;
+      });
+  </script>
+</body>
+</html>
